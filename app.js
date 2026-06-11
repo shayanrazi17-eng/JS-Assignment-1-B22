@@ -8,6 +8,6 @@ let totalNum = parseFloat(
 
 let sum = num1 + num2;
 let diff = num1 - num2;
-let percentage = ((sum / totalNum) * 100).toFixed(2);
+let percentage = ((sum / totalNum) * 100).toFixed(0);
 
 alert(`Sum = ${sum}\nDifference = ${diff}\nPercentage = ${percentage}`);
